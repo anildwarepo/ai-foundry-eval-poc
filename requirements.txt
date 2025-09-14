@@ -1,0 +1,5 @@
+azure-ai-projects==1.1.0b2
+azure-identity
+python-dotenv
+ipykernel
+azure-ai-evaluation>=1.2.0
